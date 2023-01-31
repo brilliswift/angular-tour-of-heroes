@@ -3,8 +3,6 @@ Tutorial for the framework on the official website.
 <p></p>
 <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white">
 
-# Currently app is looking like this:
-![Application GIF](TourOfHeroesGif.gif)
 # App was roughly finished in 4 days:
     Day 1. 
         - Setup the app
